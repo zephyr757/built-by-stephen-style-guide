@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" class="h-full">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>BBS Theme Demo</title>
+  <link rel="stylesheet" href="bbs-themes.css"/>
+</head>
+<body class="theme-synthwave">
+  <a class="back-button" href="#">← back</a>
+  <button class="theme-toggle" id="toggleTheme">toggle theme</button>
+
+  <main class="container">
+    <section class="profile-section">
+      <img class="profile-image" src="https://assets.ozdust.me/icons/icon-ledger.svg" alt="logo"/>
+      <h1 class="profile-name">built by <span style="color: var(--bbs-heart)">💖</span> stephen</h1>
+      <div class="profile-title">dual-theme design system — synthwave + vaporwave</div>
+      <a class="btn" href="#">primary</a>
+      <a class="btn secondary" href="#">secondary</a>
+      <a class="btn success" href="#">success (jadeite)</a>
+    </section>
+
+    <section class="about-content">
+      <h2>glass card</h2>
+      <div class="about-text">
+        <p>this card adapts to the active theme using CSS variables.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <span class="footer-logo">crafted with intent by stephen 💖 and alex 🦄</span>
+    </div>
+  </footer>
+
+  <script>
+    const key='bbs-theme';
+    const body=document.body;
+    const getStoredTheme=()=>{
+      try { return localStorage.getItem(key); }
+      catch { return null; }
+    };
+    const storeTheme=(value)=>{
+      try { localStorage.setItem(key,value); }
+      catch {/* localStorage unavailable */}
+    };
+    const set=(theme)=>{
+      body.classList.remove('theme-synthwave','theme-vaporwave');
+      body.classList.add(theme);
+      storeTheme(theme);
+    };
+    const defaultTheme=matchMedia('(prefers-color-scheme: dark)').matches?'theme-synthwave':'theme-vaporwave';
+    set(getStoredTheme() || defaultTheme);
+    document.getElementById('toggleTheme').onclick=()=> set(body.classList.contains('theme-synthwave')?'theme-vaporwave':'theme-synthwave');
+  </script>
+</body>
+</html>

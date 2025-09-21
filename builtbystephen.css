@@ -1,0 +1,41 @@
+
+/* Logo styles */
+.logo-horizontal {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+    font-size: 1.1rem;
+    color: #F4D03F;
+}
+
+.logo-horizontal .heart {
+    color: #3bc3a6; /* Jadeite heart */
+    font-size: 1.2rem;
+}
+
+.logo-vertical {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    color: #F4D03F;
+    line-height: 1.2;
+}
+
+.logo-vertical .top {
+    font-weight: 200;
+    font-size: 1rem;
+}
+
+.logo-vertical .heart {
+    color: #3bc3a6;
+    font-size: 1.5rem;
+    margin: 0.3rem 0;
+}
+
+.logo-vertical .bottom {
+    font-weight: 600;
+    font-size: 1.2rem;
+}
