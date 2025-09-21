@@ -7,52 +7,205 @@
   <link rel="stylesheet" href="bbs-themes.css"/>
 </head>
 <body class="theme-synthwave">
-  <a class="back-button" href="#">← back</a>
-  <button class="theme-toggle" id="toggleTheme">toggle theme</button>
+  <div class="bg-gradient"></div>
+  <div class="bg-grid"></div>
 
-  <main class="container">
-    <section class="profile-section">
-      <img class="profile-image" src="https://assets.ozdust.me/icons/icon-ledger.svg" alt="logo"/>
-      <h1 class="profile-name">built by <span style="color: var(--bbs-heart)">💖</span> stephen</h1>
-      <div class="profile-title">dual-theme design system — synthwave + vaporwave</div>
-      <a class="btn" href="#">primary</a>
-      <a class="btn secondary" href="#">secondary</a>
-      <a class="btn success" href="#">success (jadeite)</a>
+  <header class="hero">
+    <div class="hero-brand">
+      <span class="hero-kicker">Dual-theme glassmorphism system</span>
+      <h1 class="hero-title">built by <span class="hero-heart">💖</span> stephen</h1>
+      <p class="hero-subtitle">Synthwave nights + Vaporwave dawns. Unified by jadeite identity.</p>
+    </div>
+    <div class="hero-meta">
+      <span class="hero-tag">v2025.09</span>
+      <span class="hero-tag hero-tag--jadeite">jadeite&nbsp;core</span>
+    </div>
+  </header>
+
+  <main class="theme-showcase" role="main">
+    <section class="theme-panel is-active" data-theme="synthwave" aria-labelledby="synthwave-title">
+      <header class="panel-header">
+        <div class="panel-heading">
+          <span class="panel-icon" aria-hidden="true">🌙</span>
+          <div>
+            <h2 id="synthwave-title">Synthwave</h2>
+            <p class="panel-caption">Midnight neon • retro futurism • electric jadeite glow</p>
+          </div>
+        </div>
+        <dl class="panel-tokens">
+          <div class="token">
+            <dt>Primary</dt>
+            <dd>#ff0080</dd>
+          </div>
+          <div class="token">
+            <dt>Accent</dt>
+            <dd>#00ffff</dd>
+          </div>
+          <div class="token">
+            <dt>Glow</dt>
+            <dd>#04ffb2</dd>
+          </div>
+        </dl>
+      </header>
+
+      <div class="neon-card">
+        <div class="card-meta">
+          <span class="badge badge--active">Card</span>
+          <div class="chip-group">
+            <span class="chip is-active">Neon state</span>
+            <span class="chip">Hover</span>
+            <span class="chip">Idle</span>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-field">
+            <span class="field-label">Status</span>
+            <span class="field-value success">Success</span>
+          </div>
+          <div class="card-field">
+            <span class="field-label">CTA</span>
+            <a class="cta primary" href="#">ff90 CTA</a>
+          </div>
+          <div class="card-field">
+            <span class="field-label">Tokens</span>
+            <div class="pill-group">
+              <span class="pill">jadeite</span>
+              <span class="pill">electric cyan</span>
+              <span class="pill">plasma pink</span>
+            </div>
+          </div>
+        </div>
+        <footer class="card-footer">
+          <span class="footer-stat">0.8px glass • 25x blur • 0.5 alpha</span>
+          <span class="footer-stat">0 0 60px neon glow</span>
+        </footer>
+      </div>
     </section>
 
-    <section class="about-content">
-      <h2>glass card</h2>
-      <div class="about-text">
-        <p>this card adapts to the active theme using CSS variables.</p>
+    <div class="theme-toggle-wrapper">
+      <button class="theme-toggle is-synthwave" id="toggleTheme" type="button" aria-pressed="true" aria-label="Toggle theme">
+        <span class="toggle-icon toggle-icon--moon" aria-hidden="true">🌙</span>
+        <span class="toggle-track" aria-hidden="true">
+          <span class="toggle-thumb"></span>
+        </span>
+        <span class="toggle-icon toggle-icon--sun" aria-hidden="true">☀️</span>
+      </button>
+      <p class="toggle-hint">Cmd/Ctrl&nbsp;+&nbsp;Shift&nbsp;+&nbsp;T</p>
+    </div>
+
+    <section class="theme-panel" data-theme="vaporwave" aria-labelledby="vaporwave-title">
+      <header class="panel-header">
+        <div class="panel-heading">
+          <span class="panel-icon" aria-hidden="true">🌅</span>
+          <div>
+            <h2 id="vaporwave-title">Vaporwave</h2>
+            <p class="panel-caption">Dreamy pastels • nostalgic calm • jadeite anchor</p>
+          </div>
+        </div>
+        <dl class="panel-tokens">
+          <div class="token">
+            <dt>Primary</dt>
+            <dd>#ff9ac1</dd>
+          </div>
+          <div class="token">
+            <dt>Accent</dt>
+            <dd>#9ac1ff</dd>
+          </div>
+          <div class="token">
+            <dt>Anchor</dt>
+            <dd>#3bc3a6</dd>
+          </div>
+        </dl>
+      </header>
+
+      <div class="neon-card">
+        <div class="card-meta">
+          <span class="badge">Card</span>
+          <div class="chip-group">
+            <span class="chip is-active">Colorway</span>
+            <span class="chip">Hover</span>
+            <span class="chip">Idle</span>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-field">
+            <span class="field-label">Status</span>
+            <span class="field-value success">Success</span>
+          </div>
+          <div class="card-field">
+            <span class="field-label">CTA</span>
+            <a class="cta primary" href="#">ff9a C11</a>
+          </div>
+          <div class="card-field">
+            <span class="field-label">Tokens</span>
+            <div class="pill-group">
+              <span class="pill">jadeite</span>
+              <span class="pill">powder blue</span>
+              <span class="pill">soft pink</span>
+            </div>
+          </div>
+        </div>
+        <footer class="card-footer">
+          <span class="footer-stat">0.6 alpha glass • 24px blur</span>
+          <span class="footer-stat">0 8px 25px pastel shadow</span>
+        </footer>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="footer-content">
-      <span class="footer-logo">crafted with intent by stephen 💖 and alex 🦄</span>
-    </div>
+  <footer class="site-footer">
+    <span class="footer-lockup">crafted with intent by stephen 💖 and alex 🦄</span>
   </footer>
 
   <script>
-    const key='bbs-theme';
-    const body=document.body;
-    const getStoredTheme=()=>{
+    const key = 'bbs-theme';
+    const body = document.body;
+    const panels = Array.from(document.querySelectorAll('.theme-panel'));
+    const toggle = document.getElementById('toggleTheme');
+
+    const getStoredTheme = () => {
       try { return localStorage.getItem(key); }
       catch { return null; }
     };
-    const storeTheme=(value)=>{
-      try { localStorage.setItem(key,value); }
-      catch {/* localStorage unavailable */}
+
+    const storeTheme = (value) => {
+      try { localStorage.setItem(key, value); }
+      catch { /* storage unavailable */ }
     };
-    const set=(theme)=>{
-      body.classList.remove('theme-synthwave','theme-vaporwave');
+
+    const applyActiveStates = (theme) => {
+      panels.forEach(panel => {
+        const isActive = panel.dataset.theme === theme;
+        panel.classList.toggle('is-active', isActive);
+      });
+      const isSynthwave = theme === 'theme-synthwave';
+      toggle.setAttribute('aria-pressed', String(isSynthwave));
+      toggle.classList.toggle('is-synthwave', isSynthwave);
+    };
+
+    const setTheme = (theme) => {
+      body.classList.remove('theme-synthwave', 'theme-vaporwave');
       body.classList.add(theme);
       storeTheme(theme);
+      applyActiveStates(theme);
     };
-    const defaultTheme=matchMedia('(prefers-color-scheme: dark)').matches?'theme-synthwave':'theme-vaporwave';
-    set(getStoredTheme() || defaultTheme);
-    document.getElementById('toggleTheme').onclick=()=> set(body.classList.contains('theme-synthwave')?'theme-vaporwave':'theme-synthwave');
+
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    setTheme(getStoredTheme() || (prefersDark ? 'theme-synthwave' : 'theme-vaporwave'));
+
+    toggle.addEventListener('click', () => {
+      const next = body.classList.contains('theme-synthwave') ? 'theme-vaporwave' : 'theme-synthwave';
+      setTheme(next);
+    });
+
+    window.addEventListener('keydown', (event) => {
+      const isMac = navigator.platform.toUpperCase().includes('MAC');
+      const combo = isMac ? event.metaKey : event.ctrlKey;
+      if (combo && event.shiftKey && event.key.toLowerCase() === 't') {
+        event.preventDefault();
+        toggle.click();
+      }
+    });
   </script>
 </body>
 </html>
